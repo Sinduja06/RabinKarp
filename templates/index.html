@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rabin Karp Algorithm</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+
+            background:linear-gradient(to right,#000428,#004e92);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .container{
+
+            width:550px;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 0 25px rgba(0,0,0,0.4);
+        }
+
+        h1{
+
+            text-align:center;
+            color:#004e92;
+            margin-bottom:20px;
+        }
+
+        .box{
+
+            background:#f2f2f2;
+            padding:12px;
+            margin-bottom:15px;
+            border-radius:8px;
+        }
+
+        .label{
+
+            font-weight:bold;
+            color:#000428;
+        }
+
+        .result{
+
+            text-align:center;
+            font-size:22px;
+            color:green;
+            margin-top:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Rabin-Karp Pattern Matching</h1>
+
+        <div class="box">
+            <span class="label">Text:</span>
+            {{text}}
+        </div>
+
+        <div class="box">
+            <span class="label">Pattern:</span>
+            {{pattern}}
+        </div>
+
+        <div class="box">
+            <span class="label">Text Length:</span>
+            {{txtlen}}
+        </div>
+
+        <div class="box">
+            <span class="label">Pattern Length:</span>
+            {{patlen}}
+        </div>
+
+        <div class="result">
+
+            Pattern Found At Index: {{result}}
+
+        </div>
+
+        <div class="box">
+
+            <span class="label">Execution Time:</span>
+            {{exetime}}
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
